@@ -1,4 +1,4 @@
-These instructions currently only for Windows users.
+These instructions are currently only for Windows users.
 
 
 ## How do I make use of your marker pack? ##
