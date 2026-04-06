@@ -1,3 +1,7 @@
+Please note, there is an [Map Completion Route (Updated)](<https://github.com/LadyElyssa/LadyElyssaTacoTrails/wiki/Map-Completion-(Updated)>) for those more proficient with the Roller Beetle and Griffon.
+
+This route is for those who have access to mounts but who are still learning to get the most out of them. Roller Beetle use is for easier sections, where any terrestrial mount could be used instead. The flying mount is limited to the Skyscale.
+
 ## For 100% World Completion
 * Do WvW first for 2 x [Gifts of Battle](https://wiki.guildwars2.com/wiki/Gift_of_Battle), especially if working towards a Legendary.
 * TALK to Heroics Notary for Central Tyrian Heroics to complete all but one of the Hero Points
