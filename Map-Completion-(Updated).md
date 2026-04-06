@@ -2,6 +2,8 @@ This is an updated route that has a number of improvements over the older [Map C
 
 It is recommended, though not required, to do WvW for [Gift of Battle](https://wiki.guildwars2.com/wiki/Gift_of_Battle) x 2 as well as for [Notarized Scroll of Central Tyrian Heroics](https://wiki.guildwars2.com/wiki/Notarized_Scroll_of_Central_Tyrian_Heroics) that can save a lot of time from not having to do [Hero point](https://wiki.guildwars2.com/wiki/Hero_point)s.
 
+The barefoot route also follows this map order.
+
 
 ## For 100% World Completion
 * Do WvW first for 2 x [Gifts of Battle](https://wiki.guildwars2.com/wiki/Gift_of_Battle), especially if working towards a Legendary.
