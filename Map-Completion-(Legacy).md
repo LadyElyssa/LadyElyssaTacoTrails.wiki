@@ -60,7 +60,7 @@ Planned Route
 * Lornar's Pass ✔
 * Lion's Arch ✔
    * At **Gate Hub Plaza** take the **Gate** to **Rata Sum**
-* **Rata Sum**
+* **Rata Sum** ✔
    * Map Complete **Rata Sum** then **return** to **Lion's Arch** and continue
 * Bloodtide Coast ✔
    > Items to buy from Trading Post to trade in to the following Heart NPCs
