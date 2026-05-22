@@ -1,4 +1,4 @@
-This is an updated route that has a number of improvements over the older [Map Completion (Legacy)](<https://github.com/LadyElyssa/LadyElyssaTacoTrails/wiki/Map-Completion-(Legacy)>) and is better suited to those who are competent with the Roller Beetle and Griffon and could be seen as a stepping stone towards [Teh's Trails](https://github.com/xrandox/TehsTrails).
+This is an updated route that has a number of improvements over the older [Map Completion (Legacy)](<https://github.com/LadyElyssa/LadyElyssaTacoTrails/wiki/Map-Completion-(Legacy)>) and could be seen as a stepping stone towards [Teh's Trails](https://github.com/xrandox/TehsTrails). 
 
 It is recommended, though not required, to do WvW for [Gift of Battle](https://wiki.guildwars2.com/wiki/Gift_of_Battle) x 2 as well as for [Notarized Scroll of Central Tyrian Heroics](https://wiki.guildwars2.com/wiki/Notarized_Scroll_of_Central_Tyrian_Heroics) that can save a lot of time from not having to do [Hero point](https://wiki.guildwars2.com/wiki/Hero_point)s.
 
@@ -42,7 +42,7 @@ Planned Route
 * Black Citadel ✔
 * Lion's Arch ✔
    * At **Gate Hub Plaza** take the **Gate** to **Rata Sum**
-* **Rata Sum**
+* **Rata Sum** ✔
    * Map Complete **Rata Sum** then **return** to **Lion's Arch** and continue
 * Divinity's Reach ✔
 * Use Gate to Fields of Ruin ✔
