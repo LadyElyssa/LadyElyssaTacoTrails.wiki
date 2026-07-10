@@ -10,9 +10,11 @@ The barefoot route also follows this map order.
 * TALK to [Heroics Notary](https://wiki.guildwars2.com/wiki/Heroics_Notary) for Central Tyrian Heroics to complete all but one of the Hero Points
 
 ## Mount Tips
+* Must have at least one flying mount
 * Have Maxed Masteries for best results.
 
 ## Barefoot Tips
+* Optional Springer shortcuts included
 * Use Swiftness Skills
 * User Movement Skills like Blink, Leap, Shadowstep, Teleport
 
